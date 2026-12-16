@@ -1,0 +1,3 @@
+Email,FirstName,LastName,OrgUnit,Group,Status
+test.ivanov@example.com,Ivan,Ivanov,/Employees,sec-all-employees@example.com,Terminated
+test.petrov@example.com,Petr,Petrov,/Employees,sec-all-employees@example.com,Active
